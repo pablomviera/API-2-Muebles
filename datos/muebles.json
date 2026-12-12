@@ -3,140 +3,2907 @@
     "id_mueble": "MUE-001",
     "nombre": "Brisa",
     "categoria": "Sofá",
+    "subcategoria": "Sofá 3 plazas",
     "descripcion": "Sofá de tres plazas con funda lavable",
+    "marca": "Dehesa & Co",
+    "coleccion": "Urbana",
     "precio": 499.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 210,
       "fondo": 88,
       "alto": 82
     },
+    "volumen_m3": 1.515,
+    "superficie_suelo_m2": 1.848,
+    "peso_kg": 58,
     "color": "Gris claro",
-    "stock": 12
+    "color_hex": "#c9cdd1",
+    "familia_color": "Gris",
+    "material_principal": "Tela de poliéster",
+    "familia_material": "Tela",
+    "materiales": [
+      "Poliéster",
+      "Estructura de pino",
+      "Espuma HR"
+    ],
+    "estilo": "Escandinavo",
+    "habitaciones": [
+      "Salón"
+    ],
+    "stock": 12,
+    "plazo_entrega_dias": 3,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 5,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 15,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.5,
+      "num_resenas": 417
+    },
+    "sostenibilidad": {
+      "puntuacion": 48,
+      "certificaciones": [],
+      "material_reciclado_pct": 60,
+      "madera_fsc": false,
+      "huella_co2_kg": 121.3
+    },
+    "plazas": 3,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": true,
+    "caracteristicas": [
+      "Funda lavable",
+      "Patas de madera"
+    ],
+    "ventas_30d": 14,
+    "fecha_alta": "2024-08-08",
+    "pais_fabricacion": "Vietnam",
+    "etiquetas": [
+      "montaje fácil",
+      "envío gratis"
+    ]
   },
   {
     "id_mueble": "MUE-002",
     "nombre": "Robledal",
     "categoria": "Mesa de comedor",
+    "subcategoria": "Extensible",
     "descripcion": "Mesa extensible de madera de roble",
+    "marca": "Brisa Home",
+    "coleccion": "Costa",
     "precio": 329.0,
+    "precio_original": 439.0,
+    "descuento_pct": 25,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 140,
       "fondo": 85,
       "alto": 75
     },
+    "volumen_m3": 0.892,
+    "superficie_suelo_m2": 1.19,
+    "peso_kg": 42,
     "color": "Roble natural",
-    "stock": 7
+    "color_hex": "#c8a46e",
+    "familia_color": "Madera",
+    "material_principal": "Roble",
+    "familia_material": "Madera",
+    "materiales": [
+      "Roble macizo",
+      "Chapa de roble"
+    ],
+    "estilo": "Rústico",
+    "habitaciones": [
+      "Comedor",
+      "Cocina"
+    ],
+    "stock": 7,
+    "plazo_entrega_dias": 2,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 5,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 26,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.5,
+      "num_resenas": 461
+    },
+    "sostenibilidad": {
+      "puntuacion": 68,
+      "certificaciones": [],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 136.4
+    },
+    "plazas": 6,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": true,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Extensible hasta 200 cm"
+    ],
+    "ventas_30d": 16,
+    "fecha_alta": "2026-09-19",
+    "pais_fabricacion": "Vietnam",
+    "etiquetas": [
+      "nuevo",
+      "oferta",
+      "montaje fácil",
+      "envío gratis",
+      "extensible"
+    ]
   },
   {
     "id_mueble": "MUE-003",
     "nombre": "Nube",
     "categoria": "Estantería",
+    "subcategoria": "Modular",
     "descripcion": "Estantería modular con cinco baldas",
+    "marca": "Atelier Sur",
+    "coleccion": "Nórdica",
     "precio": 89.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 80,
       "fondo": 30,
       "alto": 190
     },
+    "volumen_m3": 0.456,
+    "superficie_suelo_m2": 0.24,
+    "peso_kg": 28,
     "color": "Blanco",
-    "stock": 18
+    "color_hex": "#f4f4f0",
+    "familia_color": "Blanco",
+    "material_principal": "Melamina",
+    "familia_material": "Tablero",
+    "materiales": [
+      "Melamina",
+      "Tablero de partículas"
+    ],
+    "estilo": "Minimalista",
+    "habitaciones": [
+      "Salón",
+      "Despacho",
+      "Dormitorio"
+    ],
+    "stock": 18,
+    "plazo_entrega_dias": 6,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 53,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.2,
+      "num_resenas": 436
+    },
+    "sostenibilidad": {
+      "puntuacion": 39,
+      "certificaciones": [
+        "CARB P2"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 63.1
+    },
+    "plazas": null,
+    "carga_max_kg": 75,
+    "modular": true,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "5 baldas regulables",
+      "Anclaje a pared incluido"
+    ],
+    "ventas_30d": 12,
+    "fecha_alta": "2025-12-14",
+    "pais_fabricacion": "Polonia",
+    "etiquetas": [
+      "modular"
+    ]
   },
   {
     "id_mueble": "MUE-004",
     "nombre": "Oliva",
     "categoria": "Silla de comedor",
+    "subcategoria": "Respaldo curvado",
     "descripcion": "Silla de comedor con respaldo curvado",
+    "marca": "Nórdika",
+    "coleccion": "Atlántico",
     "precio": 69.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 46,
       "fondo": 52,
       "alto": 82
     },
+    "volumen_m3": 0.196,
+    "superficie_suelo_m2": 0.239,
+    "peso_kg": 5.5,
     "color": "Verde oliva",
-    "stock": 14
+    "color_hex": "#6b7b3a",
+    "familia_color": "Verde",
+    "material_principal": "Haya y terciopelo",
+    "familia_material": "Tela",
+    "materiales": [
+      "Terciopelo",
+      "Patas de haya"
+    ],
+    "estilo": "Mid-century",
+    "habitaciones": [
+      "Comedor"
+    ],
+    "stock": 14,
+    "plazo_entrega_dias": 4,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 5,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 10,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.4,
+      "num_resenas": 127
+    },
+    "sostenibilidad": {
+      "puntuacion": 38,
+      "certificaciones": [],
+      "material_reciclado_pct": 10,
+      "madera_fsc": false,
+      "huella_co2_kg": 18.1
+    },
+    "plazas": 1,
+    "carga_max_kg": 110,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Apilable"
+    ],
+    "ventas_30d": 11,
+    "fecha_alta": "2026-08-08",
+    "pais_fabricacion": "Portugal",
+    "etiquetas": [
+      "nuevo",
+      "montaje fácil"
+    ]
   },
   {
     "id_mueble": "MUE-005",
     "nombre": "Lunera",
     "categoria": "Cama",
+    "subcategoria": "Cama doble",
     "descripcion": "Estructura de cama doble con cabecero",
+    "marca": "Atelier Sur",
+    "coleccion": "Atlántico",
     "precio": 279.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 160,
       "fondo": 200,
       "alto": 95
     },
+    "volumen_m3": 3.04,
+    "superficie_suelo_m2": 3.2,
+    "peso_kg": 46,
     "color": "Madera clara",
-    "stock": 6
+    "color_hex": "#d9b98a",
+    "familia_color": "Madera",
+    "material_principal": "Pino",
+    "familia_material": "Madera",
+    "materiales": [
+      "Pino macizo",
+      "Somier de láminas"
+    ],
+    "estilo": "Nórdico",
+    "habitaciones": [
+      "Dormitorio"
+    ],
+    "stock": 6,
+    "plazo_entrega_dias": 4,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 64,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.4,
+      "num_resenas": 98
+    },
+    "sostenibilidad": {
+      "puntuacion": 76,
+      "certificaciones": [
+        "FSC",
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": true,
+      "huella_co2_kg": 142.3
+    },
+    "plazas": 2,
+    "carga_max_kg": 300,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Incluye cabecero",
+      "Somier de láminas"
+    ],
+    "ventas_30d": 57,
+    "fecha_alta": "2025-05-23",
+    "pais_fabricacion": "Vietnam",
+    "etiquetas": [
+      "eco",
+      "envío gratis"
+    ]
   },
   {
     "id_mueble": "MUE-006",
     "nombre": "Nogalina",
     "categoria": "Mesita de noche",
+    "subcategoria": "Con cajón",
     "descripcion": "Mesita de noche con cajón y balda inferior",
+    "marca": "Brisa Home",
+    "coleccion": "Meseta",
     "precio": 59.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 45,
       "fondo": 38,
       "alto": 55
     },
+    "volumen_m3": 0.094,
+    "superficie_suelo_m2": 0.171,
+    "peso_kg": 9,
     "color": "Nogal",
-    "stock": 11
+    "color_hex": "#5c4033",
+    "familia_color": "Marrón",
+    "material_principal": "Chapa de nogal",
+    "familia_material": "Madera",
+    "materiales": [
+      "Chapa de nogal",
+      "MDF"
+    ],
+    "estilo": "Mid-century",
+    "habitaciones": [
+      "Dormitorio"
+    ],
+    "stock": 11,
+    "plazo_entrega_dias": 2,
+    "envio_gratis": false,
+    "coste_envio": 9.9,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 22,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.3,
+      "num_resenas": 479
+    },
+    "sostenibilidad": {
+      "puntuacion": 82,
+      "certificaciones": [
+        "FSC",
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": true,
+      "huella_co2_kg": 31.3
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Cajón con guías suaves"
+    ],
+    "ventas_30d": 68,
+    "fecha_alta": "2025-10-03",
+    "pais_fabricacion": "Portugal",
+    "etiquetas": [
+      "más vendido",
+      "eco",
+      "montaje fácil"
+    ]
   },
   {
     "id_mueble": "MUE-007",
     "nombre": "Albor",
     "categoria": "Armario",
+    "subcategoria": "2 puertas",
     "descripcion": "Armario de dos puertas con barra para colgar",
+    "marca": "Casa Taller",
+    "coleccion": "Atlántico",
     "precio": 349.0,
+    "precio_original": 389.0,
+    "descuento_pct": 10,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 100,
       "fondo": 58,
       "alto": 200
     },
+    "volumen_m3": 1.16,
+    "superficie_suelo_m2": 0.58,
+    "peso_kg": 62,
     "color": "Blanco",
-    "stock": 5
+    "color_hex": "#f4f4f0",
+    "familia_color": "Blanco",
+    "material_principal": "MDF lacado",
+    "familia_material": "Tablero",
+    "materiales": [
+      "MDF lacado",
+      "Tablero de partículas"
+    ],
+    "estilo": "Minimalista",
+    "habitaciones": [
+      "Dormitorio",
+      "Recibidor"
+    ],
+    "stock": 5,
+    "plazo_entrega_dias": 3,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 5,
+    "montaje": {
+      "dificultad": 3,
+      "minutos": 128,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.5,
+      "num_resenas": 385
+    },
+    "sostenibilidad": {
+      "puntuacion": 51,
+      "certificaciones": [
+        "CARB P2"
+      ],
+      "material_reciclado_pct": 40,
+      "madera_fsc": false,
+      "huella_co2_kg": 177.7
+    },
+    "plazas": null,
+    "carga_max_kg": 60,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Barra para colgar",
+      "Balda superior"
+    ],
+    "ventas_30d": 54,
+    "fecha_alta": "2025-12-06",
+    "pais_fabricacion": "Polonia",
+    "etiquetas": [
+      "oferta",
+      "pocas unidades",
+      "envío gratis"
+    ]
   },
   {
     "id_mueble": "MUE-008",
     "nombre": "Tilo",
     "categoria": "Escritorio",
+    "subcategoria": "Compacto",
     "descripcion": "Escritorio compacto con cajón integrado",
+    "marca": "Madera Viva",
+    "coleccion": "Atlántico",
     "precio": 129.0,
+    "precio_original": 159.0,
+    "descuento_pct": 19,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 110,
       "fondo": 55,
       "alto": 74
     },
+    "volumen_m3": 0.448,
+    "superficie_suelo_m2": 0.605,
+    "peso_kg": 19,
     "color": "Roble claro",
-    "stock": 9
+    "color_hex": "#d8bf94",
+    "familia_color": "Madera",
+    "material_principal": "Tablero chapado en roble",
+    "familia_material": "Tablero",
+    "materiales": [
+      "Tablero chapado en roble"
+    ],
+    "estilo": "Escandinavo",
+    "habitaciones": [
+      "Despacho",
+      "Dormitorio"
+    ],
+    "stock": 9,
+    "plazo_entrega_dias": 6,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 45,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.1,
+      "num_resenas": 430
+    },
+    "sostenibilidad": {
+      "puntuacion": 45,
+      "certificaciones": [
+        "CARB P2"
+      ],
+      "material_reciclado_pct": 30,
+      "madera_fsc": false,
+      "huella_co2_kg": 62.7
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Cajón integrado",
+      "Pasacables"
+    ],
+    "ventas_30d": 36,
+    "fecha_alta": "2026-01-17",
+    "pais_fabricacion": "Portugal",
+    "etiquetas": [
+      "oferta"
+    ]
   },
   {
     "id_mueble": "MUE-009",
     "nombre": "Candela",
     "categoria": "Cómoda",
+    "subcategoria": "3 cajones",
     "descripcion": "Cómoda de tres cajones con tiradores de madera",
+    "marca": "Brisa Home",
+    "coleccion": "Dehesa",
     "precio": 159.0,
+    "precio_original": 229.0,
+    "descuento_pct": 31,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 80,
       "fondo": 42,
       "alto": 85
     },
+    "volumen_m3": 0.286,
+    "superficie_suelo_m2": 0.336,
+    "peso_kg": 24,
     "color": "Crema",
-    "stock": 8
+    "color_hex": "#efe4cc",
+    "familia_color": "Beige",
+    "material_principal": "Madera lacada",
+    "familia_material": "Madera",
+    "materiales": [
+      "Pino lacado",
+      "Tiradores de madera"
+    ],
+    "estilo": "Vintage",
+    "habitaciones": [
+      "Dormitorio",
+      "Recibidor"
+    ],
+    "stock": 8,
+    "plazo_entrega_dias": 5,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 68,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.6,
+      "num_resenas": 212
+    },
+    "sostenibilidad": {
+      "puntuacion": 74,
+      "certificaciones": [
+        "FSC"
+      ],
+      "material_reciclado_pct": 10,
+      "madera_fsc": true,
+      "huella_co2_kg": 80.1
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "3 cajones amplios"
+    ],
+    "ventas_30d": 56,
+    "fecha_alta": "2026-01-04",
+    "pais_fabricacion": "Vietnam",
+    "etiquetas": [
+      "oferta",
+      "envío gratis"
+    ]
   },
   {
     "id_mueble": "MUE-010",
     "nombre": "Ribera",
     "categoria": "Banco",
+    "subcategoria": "Banco de madera",
     "descripcion": "Banco de madera para recibidor o comedor",
+    "marca": "Nórdika",
+    "coleccion": "Nórdica",
     "precio": 99.0,
+    "precio_original": 119.0,
+    "descuento_pct": 17,
+    "moneda": "EUR",
     "dimensiones_cm": {
       "ancho": 100,
       "fondo": 35,
       "alto": 45
     },
+    "volumen_m3": 0.158,
+    "superficie_suelo_m2": 0.35,
+    "peso_kg": 8,
     "color": "Madera natural",
-    "stock": 10
+    "color_hex": "#b88a5a",
+    "familia_color": "Madera",
+    "material_principal": "Pino macizo",
+    "familia_material": "Madera",
+    "materiales": [
+      "Pino macizo"
+    ],
+    "estilo": "Rústico",
+    "habitaciones": [
+      "Recibidor",
+      "Comedor"
+    ],
+    "stock": 10,
+    "plazo_entrega_dias": 6,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 5,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 22,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.4,
+      "num_resenas": 247
+    },
+    "sostenibilidad": {
+      "puntuacion": 79,
+      "certificaciones": [
+        "FSC",
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 10,
+      "madera_fsc": true,
+      "huella_co2_kg": 25.7
+    },
+    "plazas": 2,
+    "carga_max_kg": 200,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 42,
+    "fecha_alta": "2024-08-11",
+    "pais_fabricacion": "Vietnam",
+    "etiquetas": [
+      "oferta",
+      "eco",
+      "montaje fácil"
+    ]
+  },
+  {
+    "id_mueble": "MUE-011",
+    "nombre": "Duna",
+    "categoria": "Sofá",
+    "subcategoria": "Chaise longue",
+    "descripcion": "Sofá de cuatro plazas con chaise longue y tapizado de bouclé",
+    "marca": "Nórdika",
+    "coleccion": "Costa",
+    "precio": 899.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 260,
+      "fondo": 160,
+      "alto": 85
+    },
+    "volumen_m3": 3.536,
+    "superficie_suelo_m2": 4.16,
+    "peso_kg": 85,
+    "color": "Beige arena",
+    "color_hex": "#d8c3a5",
+    "familia_color": "Beige",
+    "material_principal": "Bouclé",
+    "familia_material": "Tela",
+    "materiales": [
+      "Bouclé",
+      "Estructura de haya"
+    ],
+    "estilo": "Contemporáneo",
+    "habitaciones": [
+      "Salón"
+    ],
+    "stock": 24,
+    "plazo_entrega_dias": 3,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 5,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 13,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.4,
+      "num_resenas": 123
+    },
+    "sostenibilidad": {
+      "puntuacion": 36,
+      "certificaciones": [
+        "OEKO-TEX"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 222.9
+    },
+    "plazas": 4,
+    "carga_max_kg": null,
+    "modular": true,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Chaise longue reversible"
+    ],
+    "ventas_30d": 32,
+    "fecha_alta": "2025-05-03",
+    "pais_fabricacion": "Rumanía",
+    "etiquetas": [
+      "montaje fácil",
+      "envío gratis",
+      "modular"
+    ]
+  },
+  {
+    "id_mueble": "MUE-012",
+    "nombre": "Cobalto",
+    "categoria": "Sofá",
+    "subcategoria": "2 plazas",
+    "descripcion": "Sofá de dos plazas en terciopelo con patas de madera",
+    "marca": "Brisa Home",
+    "coleccion": "Meseta",
+    "precio": 429.0,
+    "precio_original": 509.0,
+    "descuento_pct": 16,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 150,
+      "fondo": 85,
+      "alto": 80
+    },
+    "volumen_m3": 1.02,
+    "superficie_suelo_m2": 1.275,
+    "peso_kg": 38,
+    "color": "Azul petróleo",
+    "color_hex": "#1f4e5f",
+    "familia_color": "Azul",
+    "material_principal": "Terciopelo",
+    "familia_material": "Tela",
+    "materiales": [
+      "Terciopelo",
+      "Patas de roble"
+    ],
+    "estilo": "Mid-century",
+    "habitaciones": [
+      "Salón",
+      "Despacho"
+    ],
+    "stock": 4,
+    "plazo_entrega_dias": 5,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 16,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.0,
+      "num_resenas": 25
+    },
+    "sostenibilidad": {
+      "puntuacion": 52,
+      "certificaciones": [
+        "OEKO-TEX"
+      ],
+      "material_reciclado_pct": 40,
+      "madera_fsc": false,
+      "huella_co2_kg": 115.2
+    },
+    "plazas": 2,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 34,
+    "fecha_alta": "2026-05-06",
+    "pais_fabricacion": "Polonia",
+    "etiquetas": [
+      "oferta",
+      "pocas unidades",
+      "montaje fácil",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-013",
+    "nombre": "Marea",
+    "categoria": "Sofá",
+    "subcategoria": "Sofá cama",
+    "descripcion": "Sofá cama click-clack con arcón de almacenaje",
+    "marca": "Madera Viva",
+    "coleccion": "Meseta",
+    "precio": 649.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 200,
+      "fondo": 95,
+      "alto": 85
+    },
+    "volumen_m3": 1.615,
+    "superficie_suelo_m2": 1.9,
+    "peso_kg": 62,
+    "color": "Gris antracita",
+    "color_hex": "#4a4f55",
+    "familia_color": "Gris",
+    "material_principal": "Tela",
+    "familia_material": "Tela",
+    "materiales": [
+      "Tela antimanchas",
+      "Estructura metálica"
+    ],
+    "estilo": "Contemporáneo",
+    "habitaciones": [
+      "Salón",
+      "Despacho"
+    ],
+    "stock": 17,
+    "plazo_entrega_dias": 2,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 5,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 15,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 3.9,
+      "num_resenas": 463
+    },
+    "sostenibilidad": {
+      "puntuacion": 41,
+      "certificaciones": [],
+      "material_reciclado_pct": 40,
+      "madera_fsc": false,
+      "huella_co2_kg": 170.6
+    },
+    "plazas": 3,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Convertible en cama",
+      "Arcón de almacenaje"
+    ],
+    "ventas_30d": 42,
+    "fecha_alta": "2025-11-17",
+    "pais_fabricacion": "Italia",
+    "etiquetas": [
+      "montaje fácil",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-014",
+    "nombre": "Ceniza",
+    "categoria": "Butaca",
+    "subcategoria": "Butaca",
+    "descripcion": "Butaca envolvente tapizada en bouclé",
+    "marca": "Dehesa & Co",
+    "coleccion": "Costa",
+    "precio": 249.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 75,
+      "fondo": 80,
+      "alto": 95
+    },
+    "volumen_m3": 0.57,
+    "superficie_suelo_m2": 0.6,
+    "peso_kg": 14,
+    "color": "Gris ceniza",
+    "color_hex": "#8c8f94",
+    "familia_color": "Gris",
+    "material_principal": "Bouclé",
+    "familia_material": "Tela",
+    "materiales": [
+      "Bouclé",
+      "Patas de acero"
+    ],
+    "estilo": "Contemporáneo",
+    "habitaciones": [
+      "Salón",
+      "Dormitorio"
+    ],
+    "stock": 4,
+    "plazo_entrega_dias": 6,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 11,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.5,
+      "num_resenas": 312
+    },
+    "sostenibilidad": {
+      "puntuacion": 43,
+      "certificaciones": [],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 40.0
+    },
+    "plazas": 1,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 38,
+    "fecha_alta": "2025-07-27",
+    "pais_fabricacion": "España",
+    "etiquetas": [
+      "pocas unidades",
+      "montaje fácil",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-015",
+    "nombre": "Mirto",
+    "categoria": "Butaca",
+    "subcategoria": "Reclinable",
+    "descripcion": "Butaca reclinable de piel con reposapiés oculto",
+    "marca": "Hogar Norte",
+    "coleccion": "Taller",
+    "precio": 399.0,
+    "precio_original": 499.0,
+    "descuento_pct": 20,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 80,
+      "fondo": 90,
+      "alto": 100
+    },
+    "volumen_m3": 0.72,
+    "superficie_suelo_m2": 0.72,
+    "peso_kg": 26,
+    "color": "Cuero coñac",
+    "color_hex": "#9a5b2e",
+    "familia_color": "Marrón",
+    "material_principal": "Piel",
+    "familia_material": "Piel",
+    "materiales": [
+      "Piel vacuna",
+      "Estructura de madera"
+    ],
+    "estilo": "Clásico",
+    "habitaciones": [
+      "Salón"
+    ],
+    "stock": 4,
+    "plazo_entrega_dias": 4,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 10,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.2,
+      "num_resenas": 526
+    },
+    "sostenibilidad": {
+      "puntuacion": 34,
+      "certificaciones": [],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 60.8
+    },
+    "plazas": 1,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Respaldo reclinable"
+    ],
+    "ventas_30d": 12,
+    "fecha_alta": "2025-01-01",
+    "pais_fabricacion": "Rumanía",
+    "etiquetas": [
+      "oferta",
+      "pocas unidades",
+      "montaje fácil",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-016",
+    "nombre": "Alcor",
+    "categoria": "Mesa de centro",
+    "subcategoria": "Rectangular",
+    "descripcion": "Mesa de centro de nogal con balda inferior",
+    "marca": "Atelier Sur",
+    "coleccion": "Urbana",
+    "precio": 119.0,
+    "precio_original": 159.0,
+    "descuento_pct": 25,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 100,
+      "fondo": 55,
+      "alto": 40
+    },
+    "volumen_m3": 0.22,
+    "superficie_suelo_m2": 0.55,
+    "peso_kg": 14,
+    "color": "Nogal",
+    "color_hex": "#5c4033",
+    "familia_color": "Marrón",
+    "material_principal": "Nogal",
+    "familia_material": "Madera",
+    "materiales": [
+      "Chapa de nogal"
+    ],
+    "estilo": "Mid-century",
+    "habitaciones": [
+      "Salón"
+    ],
+    "stock": 14,
+    "plazo_entrega_dias": 2,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 19,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.7,
+      "num_resenas": 608
+    },
+    "sostenibilidad": {
+      "puntuacion": 82,
+      "certificaciones": [
+        "FSC",
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": true,
+      "huella_co2_kg": 48.9
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Balda inferior"
+    ],
+    "ventas_30d": 78,
+    "fecha_alta": "2026-01-10",
+    "pais_fabricacion": "Rumanía",
+    "etiquetas": [
+      "oferta",
+      "más vendido",
+      "mejor valorado",
+      "eco",
+      "montaje fácil"
+    ]
+  },
+  {
+    "id_mueble": "MUE-017",
+    "nombre": "Marmolina",
+    "categoria": "Mesa de centro",
+    "subcategoria": "Redonda",
+    "descripcion": "Mesa de centro redonda con sobre de mármol",
+    "marca": "Atelier Sur",
+    "coleccion": "Atlántico",
+    "precio": 189.0,
+    "precio_original": 229.0,
+    "descuento_pct": 17,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 90,
+      "fondo": 90,
+      "alto": 38
+    },
+    "volumen_m3": 0.308,
+    "superficie_suelo_m2": 0.81,
+    "peso_kg": 32,
+    "color": "Mármol blanco",
+    "color_hex": "#ececec",
+    "familia_color": "Blanco",
+    "material_principal": "Mármol",
+    "familia_material": "Mármol",
+    "materiales": [
+      "Sobre de mármol",
+      "Patas de acero"
+    ],
+    "estilo": "Contemporáneo",
+    "habitaciones": [
+      "Salón"
+    ],
+    "stock": 0,
+    "plazo_entrega_dias": 23,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 20,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 3.8,
+      "num_resenas": 230
+    },
+    "sostenibilidad": {
+      "puntuacion": 46,
+      "certificaciones": [],
+      "material_reciclado_pct": 40,
+      "madera_fsc": false,
+      "huella_co2_kg": 75.1
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 34,
+    "fecha_alta": "2026-01-27",
+    "pais_fabricacion": "Polonia",
+    "etiquetas": [
+      "oferta",
+      "agotado",
+      "montaje fácil",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-018",
+    "nombre": "Encina",
+    "categoria": "Mesa de comedor",
+    "subcategoria": "Redonda",
+    "descripcion": "Mesa redonda de roble macizo para cuatro",
+    "marca": "Casa Taller",
+    "coleccion": "Taller",
+    "precio": 459.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 120,
+      "fondo": 120,
+      "alto": 75
+    },
+    "volumen_m3": 1.08,
+    "superficie_suelo_m2": 1.44,
+    "peso_kg": 38,
+    "color": "Roble oscuro",
+    "color_hex": "#7a5a3a",
+    "familia_color": "Marrón",
+    "material_principal": "Roble macizo",
+    "familia_material": "Madera",
+    "materiales": [
+      "Roble macizo"
+    ],
+    "estilo": "Escandinavo",
+    "habitaciones": [
+      "Comedor"
+    ],
+    "stock": 8,
+    "plazo_entrega_dias": 3,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 28,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.5,
+      "num_resenas": 564
+    },
+    "sostenibilidad": {
+      "puntuacion": 76,
+      "certificaciones": [
+        "FSC",
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": true,
+      "huella_co2_kg": 86.0
+    },
+    "plazas": 4,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 17,
+    "fecha_alta": "2024-10-28",
+    "pais_fabricacion": "Italia",
+    "etiquetas": [
+      "eco",
+      "montaje fácil",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-019",
+    "nombre": "Sauce",
+    "categoria": "Mesa de comedor",
+    "subcategoria": "Fija",
+    "descripcion": "Mesa de comedor fija para seis con patas de acero",
+    "marca": "Casa Taller",
+    "coleccion": "Nórdica",
+    "precio": 549.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 180,
+      "fondo": 90,
+      "alto": 75
+    },
+    "volumen_m3": 1.215,
+    "superficie_suelo_m2": 1.62,
+    "peso_kg": 55,
+    "color": "Negro",
+    "color_hex": "#2b2b2b",
+    "familia_color": "Negro",
+    "material_principal": "Metal y madera",
+    "familia_material": "Metal",
+    "materiales": [
+      "Sobre de DM lacado",
+      "Patas de acero"
+    ],
+    "estilo": "Industrial",
+    "habitaciones": [
+      "Comedor"
+    ],
+    "stock": 11,
+    "plazo_entrega_dias": 5,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 27,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.4,
+      "num_resenas": 164
+    },
+    "sostenibilidad": {
+      "puntuacion": 64,
+      "certificaciones": [],
+      "material_reciclado_pct": 10,
+      "madera_fsc": false,
+      "huella_co2_kg": 156.9
+    },
+    "plazas": 6,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 39,
+    "fecha_alta": "2026-06-23",
+    "pais_fabricacion": "Italia",
+    "etiquetas": [
+      "montaje fácil",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-020",
+    "nombre": "Pino Real",
+    "categoria": "Silla de comedor",
+    "subcategoria": "Clásica",
+    "descripcion": "Silla de comedor de pino con asiento de enea",
+    "marca": "Hogar Norte",
+    "coleccion": "Nórdica",
+    "precio": 49.0,
+    "precio_original": 69.0,
+    "descuento_pct": 29,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 42,
+      "fondo": 50,
+      "alto": 85
+    },
+    "volumen_m3": 0.178,
+    "superficie_suelo_m2": 0.21,
+    "peso_kg": 4.2,
+    "color": "Madera natural",
+    "color_hex": "#c9a173",
+    "familia_color": "Madera",
+    "material_principal": "Pino",
+    "familia_material": "Madera",
+    "materiales": [
+      "Pino macizo",
+      "Enea"
+    ],
+    "estilo": "Rústico",
+    "habitaciones": [
+      "Comedor",
+      "Cocina"
+    ],
+    "stock": 6,
+    "plazo_entrega_dias": 5,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 9,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.1,
+      "num_resenas": 199
+    },
+    "sostenibilidad": {
+      "puntuacion": 84,
+      "certificaciones": [
+        "FSC",
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 20,
+      "madera_fsc": true,
+      "huella_co2_kg": 18.0
+    },
+    "plazas": 1,
+    "carga_max_kg": 100,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 75,
+    "fecha_alta": "2025-11-21",
+    "pais_fabricacion": "Italia",
+    "etiquetas": [
+      "oferta",
+      "más vendido",
+      "eco",
+      "montaje fácil"
+    ]
+  },
+  {
+    "id_mueble": "MUE-021",
+    "nombre": "Ergon",
+    "categoria": "Silla de oficina",
+    "subcategoria": "Ergonómica",
+    "descripcion": "Silla de oficina ergonómica con respaldo de malla",
+    "marca": "Nórdika",
+    "coleccion": "Meseta",
+    "precio": 229.0,
+    "precio_original": 259.0,
+    "descuento_pct": 12,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 65,
+      "fondo": 65,
+      "alto": 115
+    },
+    "volumen_m3": 0.486,
+    "superficie_suelo_m2": 0.422,
+    "peso_kg": 14,
+    "color": "Negro",
+    "color_hex": "#222222",
+    "familia_color": "Negro",
+    "material_principal": "Malla y aluminio",
+    "familia_material": "Metal",
+    "materiales": [
+      "Malla transpirable",
+      "Base de aluminio"
+    ],
+    "estilo": "Moderno",
+    "habitaciones": [
+      "Despacho"
+    ],
+    "stock": 20,
+    "plazo_entrega_dias": 4,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 18,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.1,
+      "num_resenas": 551
+    },
+    "sostenibilidad": {
+      "puntuacion": 66,
+      "certificaciones": [],
+      "material_reciclado_pct": 60,
+      "madera_fsc": false,
+      "huella_co2_kg": 32.6
+    },
+    "plazas": 1,
+    "carga_max_kg": 120,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Soporte lumbar",
+      "Reposabrazos 3D",
+      "Altura regulable"
+    ],
+    "ventas_30d": 48,
+    "fecha_alta": "2025-12-07",
+    "pais_fabricacion": "Polonia",
+    "etiquetas": [
+      "oferta",
+      "montaje fácil",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-022",
+    "nombre": "Taller",
+    "categoria": "Escritorio",
+    "subcategoria": "Regulable en altura",
+    "descripcion": "Escritorio de pie con motor eléctrico",
+    "marca": "Atelier Sur",
+    "coleccion": "Atlántico",
+    "precio": 389.0,
+    "precio_original": 489.0,
+    "descuento_pct": 20,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 140,
+      "fondo": 70,
+      "alto": 75
+    },
+    "volumen_m3": 0.735,
+    "superficie_suelo_m2": 0.98,
+    "peso_kg": 38,
+    "color": "Blanco",
+    "color_hex": "#f2f2f2",
+    "familia_color": "Blanco",
+    "material_principal": "Metal y melamina",
+    "familia_material": "Metal",
+    "materiales": [
+      "Melamina",
+      "Estructura de acero"
+    ],
+    "estilo": "Moderno",
+    "habitaciones": [
+      "Despacho"
+    ],
+    "stock": 6,
+    "plazo_entrega_dias": 4,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 51,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 3.9,
+      "num_resenas": 360
+    },
+    "sostenibilidad": {
+      "puntuacion": 48,
+      "certificaciones": [],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 78.4
+    },
+    "plazas": null,
+    "carga_max_kg": 80,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Regulable de 72 a 120 cm",
+      "Motor eléctrico",
+      "Memoria de alturas"
+    ],
+    "ventas_30d": 11,
+    "fecha_alta": "2025-11-14",
+    "pais_fabricacion": "Portugal",
+    "etiquetas": [
+      "oferta",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-023",
+    "nombre": "Atlas",
+    "categoria": "Escritorio",
+    "subcategoria": "En L",
+    "descripcion": "Escritorio en L para dos pantallas",
+    "marca": "Hogar Norte",
+    "coleccion": "Taller",
+    "precio": 219.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 160,
+      "fondo": 120,
+      "alto": 75
+    },
+    "volumen_m3": 1.44,
+    "superficie_suelo_m2": 1.92,
+    "peso_kg": 41,
+    "color": "Roble oscuro",
+    "color_hex": "#7a5a3a",
+    "familia_color": "Marrón",
+    "material_principal": "Tablero",
+    "familia_material": "Tablero",
+    "materiales": [
+      "Melamina",
+      "Patas metálicas"
+    ],
+    "estilo": "Industrial",
+    "habitaciones": [
+      "Despacho"
+    ],
+    "stock": 17,
+    "plazo_entrega_dias": 6,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 56,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.7,
+      "num_resenas": 493
+    },
+    "sostenibilidad": {
+      "puntuacion": 44,
+      "certificaciones": [
+        "CARB P2"
+      ],
+      "material_reciclado_pct": 20,
+      "madera_fsc": false,
+      "huella_co2_kg": 118.2
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Sitio para dos monitores",
+      "Pasacables"
+    ],
+    "ventas_30d": 6,
+    "fecha_alta": "2024-07-11",
+    "pais_fabricacion": "Vietnam",
+    "etiquetas": [
+      "mejor valorado",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-024",
+    "nombre": "Faro",
+    "categoria": "Mueble TV",
+    "subcategoria": "Con puertas",
+    "descripcion": "Mueble de TV con dos puertas y hueco abierto",
+    "marca": "Dehesa & Co",
+    "coleccion": "Atlántico",
+    "precio": 279.0,
+    "precio_original": 309.0,
+    "descuento_pct": 10,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 180,
+      "fondo": 40,
+      "alto": 50
+    },
+    "volumen_m3": 0.36,
+    "superficie_suelo_m2": 0.72,
+    "peso_kg": 34,
+    "color": "Roble claro",
+    "color_hex": "#d8bf94",
+    "familia_color": "Madera",
+    "material_principal": "Roble",
+    "familia_material": "Madera",
+    "materiales": [
+      "Chapa de roble"
+    ],
+    "estilo": "Escandinavo",
+    "habitaciones": [
+      "Salón"
+    ],
+    "stock": 3,
+    "plazo_entrega_dias": 5,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 48,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.2,
+      "num_resenas": 572
+    },
+    "sostenibilidad": {
+      "puntuacion": 88,
+      "certificaciones": [
+        "FSC",
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 30,
+      "madera_fsc": true,
+      "huella_co2_kg": 67.7
+    },
+    "plazas": null,
+    "carga_max_kg": 50,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Hasta TV de 65\""
+    ],
+    "ventas_30d": 61,
+    "fecha_alta": "2025-10-18",
+    "pais_fabricacion": "Polonia",
+    "etiquetas": [
+      "oferta",
+      "eco",
+      "pocas unidades",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-025",
+    "nombre": "Bruma",
+    "categoria": "Mueble TV",
+    "subcategoria": "Flotante",
+    "descripcion": "Mueble de TV flotante lacado mate",
+    "marca": "Atelier Sur",
+    "coleccion": "Atlántico",
+    "precio": 199.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 150,
+      "fondo": 35,
+      "alto": 30
+    },
+    "volumen_m3": 0.158,
+    "superficie_suelo_m2": 0.525,
+    "peso_kg": 22,
+    "color": "Gris humo",
+    "color_hex": "#6e7378",
+    "familia_color": "Gris",
+    "material_principal": "Lacado mate",
+    "familia_material": "Tablero",
+    "materiales": [
+      "MDF lacado"
+    ],
+    "estilo": "Minimalista",
+    "habitaciones": [
+      "Salón"
+    ],
+    "stock": 20,
+    "plazo_entrega_dias": 3,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 45,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.3,
+      "num_resenas": 17
+    },
+    "sostenibilidad": {
+      "puntuacion": 46,
+      "certificaciones": [
+        "CARB P2"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 66.0
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Instalación en pared"
+    ],
+    "ventas_30d": 41,
+    "fecha_alta": "2025-06-30",
+    "pais_fabricacion": "Vietnam",
+    "etiquetas": [
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-026",
+    "nombre": "Cántaro",
+    "categoria": "Aparador",
+    "subcategoria": "Aparador",
+    "descripcion": "Aparador de mango macizo con tres puertas",
+    "marca": "Dehesa & Co",
+    "coleccion": "Atlántico",
+    "precio": 589.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 160,
+      "fondo": 40,
+      "alto": 85
+    },
+    "volumen_m3": 0.544,
+    "superficie_suelo_m2": 0.64,
+    "peso_kg": 52,
+    "color": "Verde bosque",
+    "color_hex": "#2f4f3a",
+    "familia_color": "Verde",
+    "material_principal": "Mango macizo",
+    "familia_material": "Madera",
+    "materiales": [
+      "Mango macizo"
+    ],
+    "estilo": "Vintage",
+    "habitaciones": [
+      "Comedor",
+      "Salón"
+    ],
+    "stock": 0,
+    "plazo_entrega_dias": 20,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 59,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.4,
+      "num_resenas": 439
+    },
+    "sostenibilidad": {
+      "puntuacion": 84,
+      "certificaciones": [
+        "FSC",
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": true,
+      "huella_co2_kg": 153.2
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 40,
+    "fecha_alta": "2026-05-19",
+    "pais_fabricacion": "Portugal",
+    "etiquetas": [
+      "eco",
+      "agotado",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-027",
+    "nombre": "Zafiro",
+    "categoria": "Estantería",
+    "subcategoria": "Librería de pared",
+    "descripcion": "Librería de pared de metal y madera",
+    "marca": "Brisa Home",
+    "coleccion": "Taller",
+    "precio": 249.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 120,
+      "fondo": 32,
+      "alto": 200
+    },
+    "volumen_m3": 0.768,
+    "superficie_suelo_m2": 0.384,
+    "peso_kg": 48,
+    "color": "Negro",
+    "color_hex": "#2b2b2b",
+    "familia_color": "Negro",
+    "material_principal": "Metal y madera",
+    "familia_material": "Metal",
+    "materiales": [
+      "Acero",
+      "Madera de pino"
+    ],
+    "estilo": "Industrial",
+    "habitaciones": [
+      "Despacho",
+      "Salón"
+    ],
+    "stock": 17,
+    "plazo_entrega_dias": 6,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 39,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.3,
+      "num_resenas": 510
+    },
+    "sostenibilidad": {
+      "puntuacion": 66,
+      "certificaciones": [],
+      "material_reciclado_pct": 60,
+      "madera_fsc": false,
+      "huella_co2_kg": 138.3
+    },
+    "plazas": null,
+    "carga_max_kg": 150,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Anclaje a pared incluido"
+    ],
+    "ventas_30d": 59,
+    "fecha_alta": "2024-06-17",
+    "pais_fabricacion": "Portugal",
+    "etiquetas": [
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-028",
+    "nombre": "Hilo",
+    "categoria": "Estantería",
+    "subcategoria": "De escalera",
+    "descripcion": "Estantería de escalera de bambú",
+    "marca": "Nórdika",
+    "coleccion": "Taller",
+    "precio": 79.0,
+    "precio_original": 119.0,
+    "descuento_pct": 34,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 60,
+      "fondo": 36,
+      "alto": 170
+    },
+    "volumen_m3": 0.367,
+    "superficie_suelo_m2": 0.216,
+    "peso_kg": 12,
+    "color": "Bambú",
+    "color_hex": "#d9c28f",
+    "familia_color": "Madera",
+    "material_principal": "Bambú",
+    "familia_material": "Bambú",
+    "materiales": [
+      "Bambú"
+    ],
+    "estilo": "Escandinavo",
+    "habitaciones": [
+      "Salón",
+      "Baño",
+      "Cocina"
+    ],
+    "stock": 20,
+    "plazo_entrega_dias": 5,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 53,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.1,
+      "num_resenas": 525
+    },
+    "sostenibilidad": {
+      "puntuacion": 80,
+      "certificaciones": [
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 20,
+      "madera_fsc": false,
+      "huella_co2_kg": 36.1
+    },
+    "plazas": null,
+    "carga_max_kg": 40,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 68,
+    "fecha_alta": "2026-02-14",
+    "pais_fabricacion": "España",
+    "etiquetas": [
+      "oferta",
+      "más vendido",
+      "eco"
+    ]
+  },
+  {
+    "id_mueble": "MUE-029",
+    "nombre": "Zurrón",
+    "categoria": "Zapatero",
+    "subcategoria": "Con puertas abatibles",
+    "descripcion": "Zapatero estrecho con puertas abatibles",
+    "marca": "Nórdika",
+    "coleccion": "Nórdica",
+    "precio": 89.0,
+    "precio_original": 109.0,
+    "descuento_pct": 18,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 80,
+      "fondo": 30,
+      "alto": 100
+    },
+    "volumen_m3": 0.24,
+    "superficie_suelo_m2": 0.24,
+    "peso_kg": 17,
+    "color": "Blanco",
+    "color_hex": "#f4f4f0",
+    "familia_color": "Blanco",
+    "material_principal": "Melamina",
+    "familia_material": "Tablero",
+    "materiales": [
+      "Melamina"
+    ],
+    "estilo": "Minimalista",
+    "habitaciones": [
+      "Recibidor"
+    ],
+    "stock": 17,
+    "plazo_entrega_dias": 6,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 33,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.1,
+      "num_resenas": 376
+    },
+    "sostenibilidad": {
+      "puntuacion": 43,
+      "certificaciones": [
+        "CARB P2"
+      ],
+      "material_reciclado_pct": 60,
+      "madera_fsc": false,
+      "huella_co2_kg": 45.5
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Capacidad para 12 pares"
+    ],
+    "ventas_30d": 16,
+    "fecha_alta": "2025-11-27",
+    "pais_fabricacion": "Polonia",
+    "etiquetas": [
+      "oferta"
+    ]
+  },
+  {
+    "id_mueble": "MUE-030",
+    "nombre": "Mirador",
+    "categoria": "Espejo",
+    "subcategoria": "De pie",
+    "descripcion": "Espejo de pie con marco metálico",
+    "marca": "Nórdika",
+    "coleccion": "Dehesa",
+    "precio": 129.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 60,
+      "fondo": 5,
+      "alto": 170
+    },
+    "volumen_m3": 0.051,
+    "superficie_suelo_m2": 0.03,
+    "peso_kg": 11,
+    "color": "Negro",
+    "color_hex": "#222222",
+    "familia_color": "Negro",
+    "material_principal": "Metal",
+    "familia_material": "Metal",
+    "materiales": [
+      "Acero",
+      "Vidrio"
+    ],
+    "estilo": "Contemporáneo",
+    "habitaciones": [
+      "Dormitorio",
+      "Recibidor"
+    ],
+    "stock": 8,
+    "plazo_entrega_dias": 4,
+    "envio_gratis": false,
+    "coste_envio": 9.9,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 8,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.3,
+      "num_resenas": 231
+    },
+    "sostenibilidad": {
+      "puntuacion": 58,
+      "certificaciones": [],
+      "material_reciclado_pct": 30,
+      "madera_fsc": false,
+      "huella_co2_kg": 37.2
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 65,
+    "fecha_alta": "2026-05-16",
+    "pais_fabricacion": "Vietnam",
+    "etiquetas": [
+      "montaje fácil"
+    ]
+  },
+  {
+    "id_mueble": "MUE-031",
+    "nombre": "Arrullo",
+    "categoria": "Cama",
+    "subcategoria": "Con canapé",
+    "descripcion": "Cama con canapé abatible y cabecero tapizado",
+    "marca": "Casa Taller",
+    "coleccion": "Urbana",
+    "precio": 449.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 170,
+      "fondo": 215,
+      "alto": 95
+    },
+    "volumen_m3": 3.472,
+    "superficie_suelo_m2": 3.655,
+    "peso_kg": 88,
+    "color": "Gris perla",
+    "color_hex": "#b9bcc0",
+    "familia_color": "Gris",
+    "material_principal": "Tela",
+    "familia_material": "Tela",
+    "materiales": [
+      "Tela",
+      "Tablero"
+    ],
+    "estilo": "Contemporáneo",
+    "habitaciones": [
+      "Dormitorio"
+    ],
+    "stock": 9,
+    "plazo_entrega_dias": 6,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 65,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.5,
+      "num_resenas": 17
+    },
+    "sostenibilidad": {
+      "puntuacion": 35,
+      "certificaciones": [
+        "OEKO-TEX"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 181.0
+    },
+    "plazas": 2,
+    "carga_max_kg": 400,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Canapé abatible",
+      "Cabecero tapizado"
+    ],
+    "ventas_30d": 4,
+    "fecha_alta": "2026-04-28",
+    "pais_fabricacion": "España",
+    "etiquetas": [
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-032",
+    "nombre": "Pétalo",
+    "categoria": "Cama",
+    "subcategoria": "Individual",
+    "descripcion": "Cama individual metálica de estilo juvenil",
+    "marca": "Nórdika",
+    "coleccion": "Meseta",
+    "precio": 189.0,
+    "precio_original": 209.0,
+    "descuento_pct": 10,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 100,
+      "fondo": 200,
+      "alto": 80
+    },
+    "volumen_m3": 1.6,
+    "superficie_suelo_m2": 2.0,
+    "peso_kg": 22,
+    "color": "Blanco",
+    "color_hex": "#f4f4f0",
+    "familia_color": "Blanco",
+    "material_principal": "Metal",
+    "familia_material": "Metal",
+    "materiales": [
+      "Acero lacado"
+    ],
+    "estilo": "Juvenil",
+    "habitaciones": [
+      "Dormitorio"
+    ],
+    "stock": 9,
+    "plazo_entrega_dias": 4,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 75,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.0,
+      "num_resenas": 290
+    },
+    "sostenibilidad": {
+      "puntuacion": 57,
+      "certificaciones": [],
+      "material_reciclado_pct": 40,
+      "madera_fsc": false,
+      "huella_co2_kg": 46.8
+    },
+    "plazas": 1,
+    "carga_max_kg": 120,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 69,
+    "fecha_alta": "2025-06-28",
+    "pais_fabricacion": "Italia",
+    "etiquetas": [
+      "oferta",
+      "más vendido",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-033",
+    "nombre": "Brasa",
+    "categoria": "Mesita de noche",
+    "subcategoria": "Industrial",
+    "descripcion": "Mesita de noche de metal y madera",
+    "marca": "Nórdika",
+    "coleccion": "Urbana",
+    "precio": 79.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 40,
+      "fondo": 35,
+      "alto": 50
+    },
+    "volumen_m3": 0.07,
+    "superficie_suelo_m2": 0.14,
+    "peso_kg": 7,
+    "color": "Negro",
+    "color_hex": "#222222",
+    "familia_color": "Negro",
+    "material_principal": "Metal y madera",
+    "familia_material": "Metal",
+    "materiales": [
+      "Acero",
+      "Pino"
+    ],
+    "estilo": "Industrial",
+    "habitaciones": [
+      "Dormitorio"
+    ],
+    "stock": 8,
+    "plazo_entrega_dias": 3,
+    "envio_gratis": false,
+    "coste_envio": 9.9,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 27,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.7,
+      "num_resenas": 91
+    },
+    "sostenibilidad": {
+      "puntuacion": 49,
+      "certificaciones": [],
+      "material_reciclado_pct": 20,
+      "madera_fsc": false,
+      "huella_co2_kg": 19.4
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 20,
+    "fecha_alta": "2025-03-06",
+    "pais_fabricacion": "Polonia",
+    "etiquetas": [
+      "mejor valorado",
+      "montaje fácil"
+    ]
+  },
+  {
+    "id_mueble": "MUE-034",
+    "nombre": "Cordillera",
+    "categoria": "Armario",
+    "subcategoria": "Puertas correderas",
+    "descripcion": "Armario ropero de tres puertas correderas",
+    "marca": "Madera Viva",
+    "coleccion": "Taller",
+    "precio": 479.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 150,
+      "fondo": 60,
+      "alto": 220
+    },
+    "volumen_m3": 1.98,
+    "superficie_suelo_m2": 0.9,
+    "peso_kg": 94,
+    "color": "Blanco roto",
+    "color_hex": "#ebe8df",
+    "familia_color": "Blanco",
+    "material_principal": "Lacado",
+    "familia_material": "Tablero",
+    "materiales": [
+      "MDF lacado"
+    ],
+    "estilo": "Minimalista",
+    "habitaciones": [
+      "Dormitorio"
+    ],
+    "stock": 8,
+    "plazo_entrega_dias": 3,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 3,
+      "minutos": 124,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 3.8,
+      "num_resenas": 129
+    },
+    "sostenibilidad": {
+      "puntuacion": 48,
+      "certificaciones": [
+        "CARB P2"
+      ],
+      "material_reciclado_pct": 30,
+      "madera_fsc": false,
+      "huella_co2_kg": 232.2
+    },
+    "plazas": null,
+    "carga_max_kg": 90,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Puertas correderas",
+      "Espejo interior"
+    ],
+    "ventas_30d": 28,
+    "fecha_alta": "2024-11-17",
+    "pais_fabricacion": "Rumanía",
+    "etiquetas": [
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-035",
+    "nombre": "Rincón",
+    "categoria": "Cómoda",
+    "subcategoria": "6 cajones",
+    "descripcion": "Cajonera de seis cajones lacada",
+    "marca": "Brisa Home",
+    "coleccion": "Dehesa",
+    "precio": 229.0,
+    "precio_original": 289.0,
+    "descuento_pct": 21,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 110,
+      "fondo": 45,
+      "alto": 110
+    },
+    "volumen_m3": 0.544,
+    "superficie_suelo_m2": 0.495,
+    "peso_kg": 41,
+    "color": "Gris perla",
+    "color_hex": "#b9bcc0",
+    "familia_color": "Gris",
+    "material_principal": "Lacado",
+    "familia_material": "Tablero",
+    "materiales": [
+      "MDF lacado"
+    ],
+    "estilo": "Contemporáneo",
+    "habitaciones": [
+      "Dormitorio"
+    ],
+    "stock": 17,
+    "plazo_entrega_dias": 4,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 2,
+      "minutos": 68,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.8,
+      "num_resenas": 512
+    },
+    "sostenibilidad": {
+      "puntuacion": 48,
+      "certificaciones": [
+        "CARB P2"
+      ],
+      "material_reciclado_pct": 10,
+      "madera_fsc": false,
+      "huella_co2_kg": 93.3
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "6 cajones amplios"
+    ],
+    "ventas_30d": 17,
+    "fecha_alta": "2024-08-16",
+    "pais_fabricacion": "España",
+    "etiquetas": [
+      "oferta",
+      "mejor valorado",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-036",
+    "nombre": "Prado",
+    "categoria": "Banco",
+    "subcategoria": "De jardín",
+    "descripcion": "Banco de jardín de teca para dos",
+    "marca": "Brisa Home",
+    "coleccion": "Atlántico",
+    "precio": 139.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 120,
+      "fondo": 50,
+      "alto": 85
+    },
+    "volumen_m3": 0.51,
+    "superficie_suelo_m2": 0.6,
+    "peso_kg": 22,
+    "color": "Teca",
+    "color_hex": "#a67c52",
+    "familia_color": "Marrón",
+    "material_principal": "Teca",
+    "familia_material": "Madera",
+    "materiales": [
+      "Teca maciza"
+    ],
+    "estilo": "Rústico",
+    "habitaciones": [
+      "Jardín",
+      "Terraza"
+    ],
+    "stock": 24,
+    "plazo_entrega_dias": 2,
+    "envio_gratis": false,
+    "coste_envio": 29.9,
+    "garantia_anios": 5,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 17,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.7,
+      "num_resenas": 433
+    },
+    "sostenibilidad": {
+      "puntuacion": 82,
+      "certificaciones": [
+        "FSC",
+        "Ecolabel"
+      ],
+      "material_reciclado_pct": 20,
+      "madera_fsc": true,
+      "huella_co2_kg": 74.4
+    },
+    "plazas": 2,
+    "carga_max_kg": 250,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": true,
+    "lavable": false,
+    "caracteristicas": [
+      "Resistente a la intemperie"
+    ],
+    "ventas_30d": 11,
+    "fecha_alta": "2024-07-04",
+    "pais_fabricacion": "Portugal",
+    "etiquetas": [
+      "mejor valorado",
+      "eco",
+      "montaje fácil",
+      "exterior"
+    ]
+  },
+  {
+    "id_mueble": "MUE-037",
+    "nombre": "Cala",
+    "categoria": "Mesa de comedor",
+    "subcategoria": "De exterior",
+    "descripcion": "Mesa plegable de aluminio para terraza",
+    "marca": "Casa Taller",
+    "coleccion": "Urbana",
+    "precio": 99.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 70,
+      "fondo": 70,
+      "alto": 72
+    },
+    "volumen_m3": 0.353,
+    "superficie_suelo_m2": 0.49,
+    "peso_kg": 6,
+    "color": "Verde mar",
+    "color_hex": "#3f7d5a",
+    "familia_color": "Verde",
+    "material_principal": "Aluminio",
+    "familia_material": "Metal",
+    "materiales": [
+      "Aluminio"
+    ],
+    "estilo": "Mediterráneo",
+    "habitaciones": [
+      "Terraza",
+      "Jardín"
+    ],
+    "stock": 11,
+    "plazo_entrega_dias": 5,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 2,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 24,
+      "personas": 2
+    },
+    "valoracion": {
+      "media": 4.6,
+      "num_resenas": 234
+    },
+    "sostenibilidad": {
+      "puntuacion": 62,
+      "certificaciones": [],
+      "material_reciclado_pct": 20,
+      "madera_fsc": false,
+      "huella_co2_kg": 20.9
+    },
+    "plazas": 2,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": true,
+    "lavable": false,
+    "caracteristicas": [
+      "Plegable",
+      "Resistente a la intemperie"
+    ],
+    "ventas_30d": 58,
+    "fecha_alta": "2026-08-03",
+    "pais_fabricacion": "Polonia",
+    "etiquetas": [
+      "nuevo",
+      "montaje fácil",
+      "exterior"
+    ]
+  },
+  {
+    "id_mueble": "MUE-038",
+    "nombre": "Cumbre",
+    "categoria": "Perchero",
+    "subcategoria": "De pie",
+    "descripcion": "Perchero de pie con seis colgadores",
+    "marca": "Nórdika",
+    "coleccion": "Urbana",
+    "precio": 45.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 45,
+      "fondo": 45,
+      "alto": 175
+    },
+    "volumen_m3": 0.354,
+    "superficie_suelo_m2": 0.203,
+    "peso_kg": 3,
+    "color": "Negro",
+    "color_hex": "#222222",
+    "familia_color": "Negro",
+    "material_principal": "Metal",
+    "familia_material": "Metal",
+    "materiales": [
+      "Acero"
+    ],
+    "estilo": "Industrial",
+    "habitaciones": [
+      "Recibidor"
+    ],
+    "stock": 14,
+    "plazo_entrega_dias": 2,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 11,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.2,
+      "num_resenas": 383
+    },
+    "sostenibilidad": {
+      "puntuacion": 48,
+      "certificaciones": [],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 14.1
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [],
+    "ventas_30d": 81,
+    "fecha_alta": "2024-10-20",
+    "pais_fabricacion": "España",
+    "etiquetas": [
+      "más vendido",
+      "montaje fácil"
+    ]
+  },
+  {
+    "id_mueble": "MUE-039",
+    "nombre": "Chester",
+    "categoria": "Sofá",
+    "subcategoria": "Chester",
+    "descripcion": "Sofá chester de piel con capitoné",
+    "marca": "Madera Viva",
+    "coleccion": "Nórdica",
+    "precio": 1290.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 200,
+      "fondo": 90,
+      "alto": 75
+    },
+    "volumen_m3": 1.35,
+    "superficie_suelo_m2": 1.8,
+    "peso_kg": 80,
+    "color": "Cuero marrón",
+    "color_hex": "#6b3e26",
+    "familia_color": "Marrón",
+    "material_principal": "Piel",
+    "familia_material": "Piel",
+    "materiales": [
+      "Piel vacuna",
+      "Madera maciza"
+    ],
+    "estilo": "Clásico",
+    "habitaciones": [
+      "Salón"
+    ],
+    "stock": 14,
+    "plazo_entrega_dias": 2,
+    "envio_gratis": true,
+    "coste_envio": 0,
+    "garantia_anios": 5,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 16,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.6,
+      "num_resenas": 251
+    },
+    "sostenibilidad": {
+      "puntuacion": 41,
+      "certificaciones": [],
+      "material_reciclado_pct": 60,
+      "madera_fsc": false,
+      "huella_co2_kg": 174.2
+    },
+    "plazas": 3,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Capitoné"
+    ],
+    "ventas_30d": 30,
+    "fecha_alta": "2024-09-08",
+    "pais_fabricacion": "España",
+    "etiquetas": [
+      "montaje fácil",
+      "envío gratis"
+    ]
+  },
+  {
+    "id_mueble": "MUE-040",
+    "nombre": "Pizarra",
+    "categoria": "Consola",
+    "subcategoria": "Recibidor",
+    "descripcion": "Consola estrecha para recibidor con cajón",
+    "marca": "Brisa Home",
+    "coleccion": "Urbana",
+    "precio": 109.0,
+    "precio_original": null,
+    "descuento_pct": 0,
+    "moneda": "EUR",
+    "dimensiones_cm": {
+      "ancho": 100,
+      "fondo": 28,
+      "alto": 80
+    },
+    "volumen_m3": 0.224,
+    "superficie_suelo_m2": 0.28,
+    "peso_kg": 13,
+    "color": "Gris pizarra",
+    "color_hex": "#5d6770",
+    "familia_color": "Gris",
+    "material_principal": "Tablero",
+    "familia_material": "Tablero",
+    "materiales": [
+      "Melamina"
+    ],
+    "estilo": "Minimalista",
+    "habitaciones": [
+      "Recibidor"
+    ],
+    "stock": 6,
+    "plazo_entrega_dias": 4,
+    "envio_gratis": false,
+    "coste_envio": 19.9,
+    "garantia_anios": 3,
+    "montaje": {
+      "dificultad": 1,
+      "minutos": 26,
+      "personas": 1
+    },
+    "valoracion": {
+      "media": 4.4,
+      "num_resenas": 30
+    },
+    "sostenibilidad": {
+      "puntuacion": 37,
+      "certificaciones": [
+        "CARB P2"
+      ],
+      "material_reciclado_pct": 0,
+      "madera_fsc": false,
+      "huella_co2_kg": 35.5
+    },
+    "plazas": null,
+    "carga_max_kg": null,
+    "modular": false,
+    "extensible": false,
+    "apto_exterior": false,
+    "lavable": false,
+    "caracteristicas": [
+      "Cajón"
+    ],
+    "ventas_30d": 14,
+    "fecha_alta": "2026-07-17",
+    "pais_fabricacion": "Italia",
+    "etiquetas": [
+      "montaje fácil"
+    ]
   }
 ]

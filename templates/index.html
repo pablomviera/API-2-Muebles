@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muebles Explorer 2000</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/estilo.css') }}">
+</head>
+<body>
+  <div id="escritorio">
+    <div id="iconos"></div>
+    <div id="ventanas"></div>
+  </div>
+
+  <div id="menu-inicio" hidden>
+    <div class="franja"><span>Muebles</span><b>2000</b></div>
+    <ul id="menu-inicio-lista"></ul>
+  </div>
+
+  <div id="barra-tareas">
+    <button id="btn-inicio" class="btn-2000"><i class="logo-inicio"></i><b>Inicio</b></button>
+    <div class="sep-vert"></div>
+    <div id="tareas"></div>
+    <div id="bandeja"><span id="bandeja-fav" title="Favoritos">★ 0</span><span id="reloj">--:--</span></div>
+  </div>
+
+  <div id="aviso" role="status"></div>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
