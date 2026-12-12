@@ -1,0 +1,142 @@
+[
+  {
+    "id_mueble": "MUE-001",
+    "nombre": "Brisa",
+    "categoria": "Sofá",
+    "descripcion": "Sofá de tres plazas con funda lavable",
+    "precio": 499.0,
+    "dimensiones_cm": {
+      "ancho": 210,
+      "fondo": 88,
+      "alto": 82
+    },
+    "color": "Gris claro",
+    "stock": 12
+  },
+  {
+    "id_mueble": "MUE-002",
+    "nombre": "Robledal",
+    "categoria": "Mesa de comedor",
+    "descripcion": "Mesa extensible de madera de roble",
+    "precio": 329.0,
+    "dimensiones_cm": {
+      "ancho": 140,
+      "fondo": 85,
+      "alto": 75
+    },
+    "color": "Roble natural",
+    "stock": 7
+  },
+  {
+    "id_mueble": "MUE-003",
+    "nombre": "Nube",
+    "categoria": "Estantería",
+    "descripcion": "Estantería modular con cinco baldas",
+    "precio": 89.0,
+    "dimensiones_cm": {
+      "ancho": 80,
+      "fondo": 30,
+      "alto": 190
+    },
+    "color": "Blanco",
+    "stock": 18
+  },
+  {
+    "id_mueble": "MUE-004",
+    "nombre": "Oliva",
+    "categoria": "Silla de comedor",
+    "descripcion": "Silla de comedor con respaldo curvado",
+    "precio": 69.0,
+    "dimensiones_cm": {
+      "ancho": 46,
+      "fondo": 52,
+      "alto": 82
+    },
+    "color": "Verde oliva",
+    "stock": 14
+  },
+  {
+    "id_mueble": "MUE-005",
+    "nombre": "Lunera",
+    "categoria": "Cama",
+    "descripcion": "Estructura de cama doble con cabecero",
+    "precio": 279.0,
+    "dimensiones_cm": {
+      "ancho": 160,
+      "fondo": 200,
+      "alto": 95
+    },
+    "color": "Madera clara",
+    "stock": 6
+  },
+  {
+    "id_mueble": "MUE-006",
+    "nombre": "Nogalina",
+    "categoria": "Mesita de noche",
+    "descripcion": "Mesita de noche con cajón y balda inferior",
+    "precio": 59.0,
+    "dimensiones_cm": {
+      "ancho": 45,
+      "fondo": 38,
+      "alto": 55
+    },
+    "color": "Nogal",
+    "stock": 11
+  },
+  {
+    "id_mueble": "MUE-007",
+    "nombre": "Albor",
+    "categoria": "Armario",
+    "descripcion": "Armario de dos puertas con barra para colgar",
+    "precio": 349.0,
+    "dimensiones_cm": {
+      "ancho": 100,
+      "fondo": 58,
+      "alto": 200
+    },
+    "color": "Blanco",
+    "stock": 5
+  },
+  {
+    "id_mueble": "MUE-008",
+    "nombre": "Tilo",
+    "categoria": "Escritorio",
+    "descripcion": "Escritorio compacto con cajón integrado",
+    "precio": 129.0,
+    "dimensiones_cm": {
+      "ancho": 110,
+      "fondo": 55,
+      "alto": 74
+    },
+    "color": "Roble claro",
+    "stock": 9
+  },
+  {
+    "id_mueble": "MUE-009",
+    "nombre": "Candela",
+    "categoria": "Cómoda",
+    "descripcion": "Cómoda de tres cajones con tiradores de madera",
+    "precio": 159.0,
+    "dimensiones_cm": {
+      "ancho": 80,
+      "fondo": 42,
+      "alto": 85
+    },
+    "color": "Crema",
+    "stock": 8
+  },
+  {
+    "id_mueble": "MUE-010",
+    "nombre": "Ribera",
+    "categoria": "Banco",
+    "descripcion": "Banco de madera para recibidor o comedor",
+    "precio": 99.0,
+    "dimensiones_cm": {
+      "ancho": 100,
+      "fondo": 35,
+      "alto": 45
+    },
+    "color": "Madera natural",
+    "stock": 10
+  }
+]
